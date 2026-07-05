@@ -1,0 +1,13 @@
+[package]
+name = "telemetry_daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serialport = "4.7.1"
+mavlink = { version = "0.15.1", default-features = false, features = ["common", "std"] }
+shared = { path = "../shared" }

@@ -1,0 +1,27 @@
+map_version = 1
+source_run_id = "seed-map"
+generated_at_epoch_ms = 1760000000000
+
+[[waypoints]]
+letter = "A"
+x_m = 3.2
+y_m = 1.8
+z_m = 0.8
+confidence = 0.93
+observed_at_epoch_ms = 1760000000100
+
+[[waypoints]]
+letter = "B"
+x_m = 8.4
+y_m = 3.1
+z_m = 0.9
+confidence = 0.91
+observed_at_epoch_ms = 1760000000200
+
+[[waypoints]]
+letter = "C"
+x_m = 11.7
+y_m = 5.4
+z_m = 0.85
+confidence = 0.89
+observed_at_epoch_ms = 1760000000300
